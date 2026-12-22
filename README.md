@@ -1,114 +1,165 @@
 
-<!-- ======================================================= -->
-<!--                    PRATIK RAJ                            -->
-<!-- ======================================================= -->
+<!-- ======================================================== -->
+<!--                  PRATIK RAJ | PROFILE                    -->
+<!--             MINIMAL / DARK / ANIMATED                     -->
+<!-- ======================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=PRATIK%20RAJ&fontSize=65&fontColor=ffffff&color=0:09090b,50:171717,100:27272a&stroke=6366f1&strokeWidth=1&animation=fadeIn&fontAlignY=50&desc=ENGINEERING%20INTELLIGENCE.%20BUILDING%20IMPACT.&descSize=13&descAlignY=70" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:09090b,35:11111b,65:211d3d,100:164e63&text=PRATIK%20RAJ&fontSize=82&fontColor=ffffff&fontAlignY=43&animation=twinkling&desc=ENGINEERING%20INTELLIGENCE.%20BUILDING%20IMPACT.&descSize=15&descAlignY=64"/>
 
 <br/>
 
 <a href="https://pratik-raj.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit-6366f1?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/▲%20PORTFOLIO-VISIT-555555?style=for-the-badge&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/pratikraj0/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-2867B2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:pratikraj02508@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-CB4949?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/Pratiik-glitch">
-  <img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-333333?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**AI/ML Engineer · Full-Stack Developer · Researcher**
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=A5A5C8&center=true&vCenter=true&width=750&lines=AI%2FML+ENGINEER+%E2%80%A2+FULL+STACK+DEVELOPER;GENERATIVE+AI+%E2%80%A2+AGENTIC+SYSTEMS;GRAPHRAG+%E2%80%A2+COMPUTER+VISION+%E2%80%A2+RESEARCH;BUILDING+INTELLIGENT+SYSTEMS."/>
 
-*Transforming complex problems into intelligent, scalable solutions.*
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Pratiik-glitch&style=flat-square&color=555555&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## `$ whoami`
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=2500&pause=1000&color=77778F&center=true&vCenter=true&width=800&lines=ARTIFICIAL+INTELLIGENCE+%2F+MACHINE+LEARNING;SOFTWARE+ENGINEERING+%2F+DATA+SCIENCE;RESEARCH+%2F+INNOVATION+%2F+ENGINEERING"/>
+
+</div>
+
+## 01. ABOUT ME
+
+<img align="right" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 I'm **Pratik Raj**, a Computer Science and Engineering undergraduate specializing in Data Science at **SRM Institute of Science and Technology**.
 
-I work at the intersection of Artificial Intelligence, software engineering, and data-driven innovation — building systems that go beyond prototypes and solve practical problems.
+I work at the intersection of Artificial Intelligence, software engineering, and data-driven innovation.
 
-My experience spans Generative AI, Agentic Systems, GraphRAG, Computer Vision, NLP, full-stack engineering, and software testing.
+My interests revolve around designing intelligent systems, building scalable applications, and transforming complex technical challenges into practical solutions.
 
-I'm particularly interested in engineering intelligent systems that are reliable, explainable, and scalable.
+- 🎓 B.Tech CSE (Data Science) — SRMIST
+- 🤖 Artificial Intelligence & Machine Learning
+- 🧠 Generative AI & Agentic Systems
+- 🧬 GraphRAG & Knowledge Graphs
+- 👁️ Computer Vision & NLP
+- ⚙️ Full-Stack Development
+- 📄 IEEE Research & Intellectual Property
+- ☁️ AWS Certified Machine Learning Engineer
+
+<br clear="right"/>
+
+---
+
+## 02. DEVELOPER PROFILE
 
 ```python
 class PratikRaj:
 
     def __init__(self):
+        self.name = "Pratik Raj"
         self.role = "AI/ML & Software Engineer"
-        self.education = "B.Tech CSE (Data Science) @ SRMIST"
+        self.education = "CSE (Data Science) @ SRMIST"
         self.graduation = 2027
 
         self.specializations = [
-            "Artificial Intelligence & Machine Learning",
-            "Generative AI & Agentic Systems",
+            "Artificial Intelligence",
+            "Generative AI",
+            "Agentic Systems",
             "GraphRAG & Knowledge Graphs",
-            "Computer Vision & NLP",
+            "Computer Vision",
+            "Natural Language Processing",
             "Full-Stack Engineering",
             "Software Testing & Automation"
         ]
 
-        self.current_focus = [
-            "Building intelligent applications",
-            "Research-driven engineering",
-            "Scalable AI architectures"
-        ]
+        self.philosophy = "Research. Engineer. Innovate."
 
-    def say_hello(self):
+    def build(self):
+        return "Intelligent solutions for real-world problems."
+
+    def collaborate(self):
         return "Let's build something meaningful."
+
+
+developer = PratikRaj()
 ```
 
 ---
 
-## `01 / PROFESSIONAL HIGHLIGHTS`
+## 03. ACHIEVEMENTS & RECOGNITION
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=2500&pause=1200&color=A5A5C8&center=true&vCenter=true&width=650&lines=RECOGNITION+THROUGH+INNOVATION.;ENGINEERING+WITH+PURPOSE.;TURNING+IDEAS+INTO+IMPACT."/>
+
+</div>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏆 National Recognition
-**Hacktank – Optima 2025**
+### 🏆 Hacktank — Optima 2025
 
-Winner at IIT Kharagpur.
+**Winner | IIT Kharagpur**
 
-Ranked 1st among 500+ teams. Awarded ₹50,000 for an AI-powered video proctoring solution.
+- 1st among 500+ teams.
+- ₹50,000 prize.
+- AI-powered video proctoring solution.
+- April 2025.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📄 Research & Innovation
-**IEEE Publications + Patent**
+### 🥇 CodeEthics — Unstop
 
-Co-authored IEEE research publications and developed patented AI-based examination proctoring technology.
+**National-Level Winner**
+
+- Recognized for innovation.
+- Sustainable technology solution.
+- Nationwide competition.
+- February 2025.
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ☁️ AWS Certified
-**Machine Learning Engineer – Associate**
+### 📄 IEEE Research
 
-Validated expertise in machine learning engineering and AWS technologies.
+**Published Research**
+
+AI-Based Exam Proctoring System.
+
+IEEE Scopus-indexed conference paper.
+
+September 2025 · Co-author.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🥇 Competitive Achievement
-**CodeEthics – Unstop**
+### 💡 Patent
 
-National-level winner for innovation and impact in sustainable technology.
+**Issued Patent**
+
+AI-Based Exam Proctoring System using Transformers.
+
+Design Office, Kolkata.
+
+August 2025.
 
 </td>
 </tr>
@@ -116,233 +167,322 @@ National-level winner for innovation and impact in sustainable technology.
 
 ---
 
-## `02 / TECHNICAL ARSENAL`
+## 04. TECHNICAL ARSENAL
 
-### Programming Languages
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,sql&theme=dark"/>
-</p>
+### PROGRAMMING LANGUAGES
 
-### AI / Machine Learning / Generative AI
+<img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark"/>
 
-<p>
+`Python` · `Java` · `JavaScript` · `TypeScript` · `SQL`
+
+<br/>
+
+### ARTIFICIAL INTELLIGENCE & MACHINE LEARNING
+
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark"/>
-</p>
 
 `Machine Learning` · `Deep Learning` · `Generative AI` · `LangGraph` · `GraphRAG` · `NLP` · `NER` · `Computer Vision` · `Vision Transformers` · `SciSpacy` · `NetworkX`
 
-### Full-Stack & Backend Engineering
+<br/>
 
-<p>
+### FULL-STACK & BACKEND ENGINEERING
+
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask&theme=dark"/>
-</p>
 
-`REST APIs` · `JWT Authentication` · `RBAC` · `Microservices` · `API Integration`
+`React` · `Next.js` · `Node.js` · `Express.js` · `FastAPI` · `Flask` · `REST APIs` · `JWT` · `RBAC` · `Microservices`
 
-### Data Engineering & Databases
+<br/>
 
-<p>
+### DATA ENGINEERING & DATABASES
+
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark"/>
-</p>
 
-`Pandas` · `ETL Pipelines` · `Data Analysis` · `Statistical Analysis` · `Predictive Analytics` · `Data Visualization` · `Data Warehousing`
+`Pandas` · `ETL` · `Data Analysis` · `Statistical Analysis` · `Predictive Analytics` · `Data Visualization` · `Data Warehousing`
 
-### Cloud, DevOps & Development Tools
+<br/>
 
-<p>
+### CLOUD, DEVOPS & DEVELOPMENT TOOLS
+
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode&theme=dark"/>
-</p>
 
-`CI/CD` · `Agile` · `OOP` · `Data Structures & Algorithms` · `Information Security`
+`AWS` · `Docker` · `Git` · `GitHub` · `CI/CD` · `Agile` · `OOP` · `DSA` · `Information Security`
+
+</div>
 
 ---
 
-## `03 / SELECTED ENGINEERING PROJECTS`
+## 05. SELECTED ENGINEERING PROJECTS
 
-### 🧬 BioCause AI
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=85859E&center=true&vCenter=true&width=700&lines=SELECTED+WORK.;RESEARCH-DRIVEN+ENGINEERING.;BUILT+TO+SOLVE+REAL+PROBLEMS."/>
+
+</div>
+
+### 01 / BioCause AI
+
 **Decoupled GraphRAG Discovery Platform**
 
-`Python` `SciSpacy` `NetworkX` `Gemini API` `FastAPI` `React`
+<sub>PYTHON · SCISPACY · NETWORKX · GEMINI API · FASTAPI · REACT</sub>
 
-An AI-powered literature-based discovery platform designed to identify evidence-grounded biomedical relationships and generate causal hypotheses.
+An intelligent biomedical literature discovery platform combining NLP, knowledge graphs, and GraphRAG to generate evidence-grounded causal hypotheses.
 
-- Engineered a biomedical entity extraction pipeline using SciSpacy NER.
-- Developed a graph optimization workflow using NetworkX and statistical co-occurrence filtering.
+**Engineering Highlights**
+
+- Developed biomedical entity extraction using SciSpacy NER.
+- Designed a graph optimization workflow using NetworkX.
+- Implemented statistical co-occurrence threshold filtering.
 - Reduced 5,900 raw co-occurrences to 530 validated causal hypotheses.
 - Achieved **0.94 precision** through a noise-reduction pipeline.
-- Designed a decoupled architecture combining literature mining, knowledge graphs, and GraphRAG.
 
-**Focus:** Biomedical AI · Knowledge Graphs · GraphRAG · Research Automation
+`BIOMEDICAL AI` `GRAPHRAG` `KNOWLEDGE GRAPHS` `NLP`
 
 ---
 
-### 📊 Placement Dashboard & AI Chatbot
+### 02 / Placement Dashboard & AI Chatbot
+
 **Intelligent Placement Analytics Platform**
 
-`Python` `Pandas` `LangGraph` `MongoDB` `FastAPI` `React`
+<sub>PYTHON · PANDAS · LANGGRAPH · MONGODB · FASTAPI · REACT</sub>
 
-An end-to-end placement analytics platform integrating automated data processing, interactive visualizations, and an agentic conversational interface.
+An end-to-end placement analytics platform combining automated data processing, predictive analytics, and an agentic conversational interface.
 
-- Built automated Pandas pipelines, reducing manual preprocessing time by **40%**.
+**Engineering Highlights**
+
+- Automated Pandas pipelines, reducing manual preprocessing by **40%**.
 - Developed a LangGraph-powered chatbot with multi-hop semantic reasoning.
 - Improved natural-language database lookup latency by **40%**.
 - Achieved **95% test coverage**.
-- Developed predictive placement analytics and visualizations.
+- Built visualizations for hiring patterns and predictive placement analytics.
 - Improved data pipeline monitoring efficiency by **30%**.
 
-**Focus:** Agentic AI · Data Engineering · Full-Stack Development · Analytics
+`AGENTIC AI` `DATA ENGINEERING` `FULL STACK` `ANALYTICS`
 
 ---
 
-### 👁️ KairosEye
+### 03 / KairosEye
+
 **API Monitoring & Anomaly Detection System**
 
-`Python` `Flask` `REST APIs` `Machine Learning`
+<sub>PYTHON · FLASK · REST APIs · MACHINE LEARNING</sub>
 
 A real-time API health monitoring and anomaly detection system developed in the Barclays Chennai campus context.
 
-- Developed intelligent API monitoring with tandem anomaly detection.
+**Engineering Highlights**
+
+- Developed a real-time API health monitoring system.
+- Implemented tandem anomaly detection.
 - Achieved **82% detection accuracy**.
 - Reduced false positives by **25%**.
 - Created 50+ API dashboards.
 - Reduced engineering troubleshooting effort by **30%**.
 
-**Focus:** Software Reliability · API Monitoring · Machine Learning · Anomaly Detection
+`API MONITORING` `ANOMALY DETECTION` `SOFTWARE RELIABILITY`
 
 ---
 
-## `04 / RESEARCH & INTELLECTUAL PROPERTY`
+## 06. RESEARCH & INTELLECTUAL PROPERTY
 
-### 📑 IEEE Research Publications
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=2800&pause=1000&color=A5A5C8&center=true&vCenter=true&width=700&lines=RESEARCHING+WHAT'S+POSSIBLE.;ENGINEERING+WHAT'S+NEXT."/>
+
+</div>
+
+### IEEE Publication 01
 
 **AI-Based Exam Proctoring System**
 
-IEEE Scopus-indexed conference paper · September 2025 · Co-author
+<sub>IEEE SCOPUS-INDEXED CONFERENCE · SEPTEMBER 2025 · CO-AUTHOR</sub>
 
 - Transformer-based examination monitoring using Vision Transformers.
-- Multi-region behavioral analysis covering eyes, hands, and mouth.
-- Few-shot behavioral adaptation and temporal sequence modeling.
+- Multi-region behavioral analysis: eyes, hands, and mouth.
+- Few-shot behavioral adaptation.
+- Temporal transformer architecture.
 - Graph reasoning for sequence-based cheating detection.
+
+### IEEE Publication 02
 
 **BioCause AI: A Decoupled GraphRAG Architecture for Automated Literature-Based Discovery and Causal Hypothesis Generation**
 
-IEEE · Presented at ComNet 2026
+<sub>IEEE · PRESENTED AT COMNET 2026</sub>
 
-- Combines biomedical literature mining and knowledge graphs.
-- Uses GraphRAG for evidence-grounded causal hypothesis generation.
+- Biomedical literature mining.
+- Knowledge graph-based discovery.
+- GraphRAG-powered causal hypothesis generation.
+- Evidence-grounded reasoning.
 
-### 💡 Patent
+### Issued Patent
 
 **AI-Based Exam Proctoring System using Transformers**
 
-Issued · Design Office, Kolkata · August 2025
+<sub>DESIGN OFFICE, KOLKATA · AUGUST 2025</sub>
 
-An adaptive remote examination proctoring framework integrating:
+Core innovations:
 
-- Vision Transformer (ViT)
-- Multi-Region of Interest Analysis
-- Few-Shot Behavior Profiling
-- Temporal Sequence Disruption Detection
-- Meta-Learning and Temporal Self-Attention
-
----
-
-## `05 / CERTIFICATIONS`
-
-| Certification | Issuer |
-|---|---|
-| AWS Certified Machine Learning Engineer – Associate | Amazon Web Services |
-| Oracle Cloud Infrastructure 2025 Certified Generative AI Professional | Oracle |
-| Oracle Cloud Infrastructure 2025 Certified Data Science Professional | Oracle |
-| AWS Academy Graduate – Cloud Foundations | AWS Academy |
-| Business Intelligence and Data Analytics with Tableau | Coursera |
+- Vision Transformer (ViT).
+- Multi-Region of Interest Analysis.
+- Few-Shot Behavior Profiling.
+- Temporal Sequence Disruption Detection.
+- Meta-Learning.
+- Temporal Self-Attention.
 
 ---
 
-## `06 / EXPERIENCE & LEADERSHIP`
+## 07. CERTIFICATIONS
 
-**Full-Stack Intern — SRM Institute of Science and Technology**
+<div align="center">
 
-`August 2025 – November 2025`
+<img src="https://img.shields.io/badge/AWS-Machine%20Learning%20Engineer%20Associate-444444?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/ORACLE-Generative%20AI%20Professional-444444?style=flat-square&logo=oracle&logoColor=F80000"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/ORACLE-Data%20Science%20Professional-444444?style=flat-square&logo=oracle&logoColor=F80000"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/AWS-Academy%20Cloud%20Foundations-444444?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/COURSERA-Business%20Intelligence%20%26%20Tableau-444444?style=flat-square&logo=coursera&logoColor=0056D2"/>
+
+</div>
+
+---
+
+## 08. EXPERIENCE & LEADERSHIP
+
+### Full-Stack Intern
+
+**SRM Institute of Science and Technology**
+
+<sub>AUGUST 2025 — NOVEMBER 2025</sub>
 
 Placement Dashboard (Offline)
 
 - Contributed to the development of a placement analytics dashboard.
 - Worked across data engineering, Generative AI, and full-stack development.
 
-**Team Supervisor — Centinel**
+### Team Supervisor — Centinel
 
-`August 2024 – March 2025`
+<sub>AUGUST 2024 — MARCH 2025</sub>
 
 - Managed a multidisciplinary technical team.
-- Coordinated Agile project execution and mentored team members.
-- Led execution strategy for technical club activities.
+- Coordinated Agile project execution.
+- Mentored team members.
+- Led execution strategy for club activities.
 
-**Creative Head — Data Science Community**
+### Creative Head — Data Science Community
 
-`June 2024 – June 2025`
+<sub>JUNE 2024 — JUNE 2025</sub>
 
-- Formulated data strategy and roadmaps.
-- Promoted automation, analytical efficiency, and reproducible workflows.
+- Formulated data strategies and roadmaps.
+- Improved analytical workflows through automation.
+- Promoted efficiency and reproducibility practices.
 
 ---
 
-## `07 / GITHUB ANALYTICS`
+## 09. GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pratiik-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=2500&pause=1200&color=85859E&center=true&vCenter=true&width=650&lines=CODE.+COMMIT.+CREATE.;CONSISTENCY+OVER+COMPLEXITY."/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratiik-glitch&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<br/><br/>
 
-<br/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pratiik-glitch&show_icons=true&theme=transparent&hide_border=true&title_color=A5A5C8&text_color=999999&icon_color=818CF8&rank_icon=github&include_all_commits=true"/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Pratiik-glitch&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratiik-glitch&layout=compact&theme=transparent&hide_border=true&title_color=A5A5C8&text_color=999999&langs_count=8"/>
+
+<br/><br/>
+
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=Pratiik-glitch&theme=transparent&hide_border=true&ring=818CF8&fire=A5A5C8&currStreakLabel=A5A5C8&sideLabels=999999&dates=777777"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pratiik-glitch&bg_color=00000000&color=A5A5C8&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
 
 </div>
 
 ---
 
-## `08 / EDUCATION`
+## 10. EDUCATION
 
-**SRM Institute of Science and Technology**
+<div align="center">
 
-B.Tech — Computer Science and Engineering (Data Science)
+### SRM INSTITUTE OF SCIENCE AND TECHNOLOGY
 
-Expected Graduation: 2027 · CGPA: 7.8/10
+**B.Tech — Computer Science and Engineering (Data Science)**
+
+Kattankulathur, Chennai
+
+Expected Graduation: 2027
+
+**CGPA: 7.8 / 10**
+
+</div>
 
 ---
 
-## `09 / LET'S CONNECT`
-
-I'm open to opportunities, research collaborations, engineering challenges, and projects involving AI/ML, Generative AI, full-stack development, and intelligent systems.
+## 11. CONTRIBUTION MATRIX
 
 <div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=2500&pause=1000&color=85859E&center=true&vCenter=true&width=650&lines=EVERY+COMMIT+COUNTS.;KEEP+BUILDING.+KEEP+EXPLORING."/>
+
+<br/><br/>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pratiik-glitch/Pratiik-glitch/output/github-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pratiik-glitch/Pratiik-glitch/output/github-snake.svg"/>
+<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Pratiik-glitch/Pratiik-glitch/output/github-snake.svg" width="100%"/>
+</picture>
+
+</div>
+
+---
+
+## 12. LET'S CONNECT
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=A5A5C8&center=true&vCenter=true&width=750&lines=HAVE+AN+IDEA%3F+LET'S+ENGINEER+IT.;OPEN+TO+COLLABORATIONS+AND+OPPORTUNITIES.;LET'S+BUILD+SOMETHING+MEANINGFUL."/>
+
+<br/><br/>
 
 <a href="https://pratik-raj.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-555555?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/pratikraj0/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-444444?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="mailto:pratikraj02508@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-444444?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 <a href="https://github.com/Pratiik-glitch">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-444444?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**"Building intelligent systems. Engineering meaningful impact."**
+**ENGINEERING INTELLIGENCE. BUILDING IMPACT.**
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Pratiik-glitch&style=flat-square&color=6366f1&label=PROFILE+VIEWS"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,100:312e81&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:09090b,50:17152e,100:164e63&animation=twinkling"/>
 
 </div>
+
+<!-- ======================================================== -->
+<!--                    END OF README                          -->
+<!-- ======================================================== -->
