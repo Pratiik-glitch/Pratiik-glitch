@@ -1,27 +1,17 @@
 
-<!-- ===================================================== -->
-<!--                 PRATIK RAJ | PROFILE                  -->
-<!--          DARK CINEMATIC / ANIMATED EDITION             -->
-<!-- ===================================================== -->
+<!-- ======================================================== -->
+<!--                  PRATIK RAJ | PROFILE                    -->
+<!--             MINIMAL / DARK / ANIMATED                     -->
+<!-- ======================================================== -->
 
 <div align="center">
 
-<!-- ANIMATED BACKGROUND -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=270&color=0:08090d,25:11111b,55:211d3d,80:142b43,100:164e63&fontColor=ffffff&animation=twinkling&stroke=6366f1&strokeWidth=0.5"/>
-
-<!-- ANIMATED NAME -->
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Arial&weight=800&size=65&duration=1800&pause=1200&color=FFFFFF&center=true&vCenter=true&width=850&height=100&lines=PRATIK+RAJ"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Arial&weight=600&size=16&duration=2500&pause=1000&color=D1D5DB&center=true&vCenter=true&width=750&height=35&lines=ENGINEERING+INTELLIGENCE.+BUILDING+IMPACT."/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:09090b,35:11111b,65:211d3d,100:164e63&text=PRATIK%20RAJ&fontSize=82&fontColor=ffffff&fontAlignY=43&animation=twinkling&desc=ENGINEERING%20INTELLIGENCE.%20BUILDING%20IMPACT.&descSize=15&descAlignY=64"/>
 
 <br/>
 
-<!-- NAVIGATION -->
-
 <a href="https://pratik-raj.vercel.app/">
-<img src="https://img.shields.io/badge/▲%20PORTFOLIO-VISIT-555555?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/▲%20PORTFOLIO-VISIT-555555?style=for-the-badge&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/pratikraj0/">
 <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-2867B2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -35,9 +25,9 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=2500&pause=700&color=A5A5C8&center=true&vCenter=true&width=750&lines=AI%2FML+ENGINEER;FULL+STACK+DEVELOPER;GENERATIVE+AI+%7C+AGENTIC+SYSTEMS;GRAPHRAG+%7C+COMPUTER+VISION+%7C+RESEARCH"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=A5A5C8&center=true&vCenter=true&width=750&lines=AI%2FML+ENGINEER+%E2%80%A2+FULL+STACK+DEVELOPER;GENERATIVE+AI+%E2%80%A2+AGENTIC+SYSTEMS;GRAPHRAG+%E2%80%A2+COMPUTER+VISION+%E2%80%A2+RESEARCH;BUILDING+INTELLIGENT+SYSTEMS."/>
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=Pratiik-glitch&style=flat-square&color=555555&label=PROFILE+VIEWS"/>
 
@@ -47,13 +37,13 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=2500&pause=900&color=77778F&center=true&vCenter=true&width=800&lines=ARTIFICIAL+INTELLIGENCE+%2F+MACHINE+LEARNING;SOFTWARE+ENGINEERING+%2F+DATA+SCIENCE;RESEARCH+%2F+INNOVATION+%2F+ENGINEERING"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=2500&pause=1000&color=77778F&center=true&vCenter=true&width=800&lines=ARTIFICIAL+INTELLIGENCE+%2F+MACHINE+LEARNING;SOFTWARE+ENGINEERING+%2F+DATA+SCIENCE;RESEARCH+%2F+INNOVATION+%2F+ENGINEERING"/>
 
 </div>
 
 ## 01. ABOUT ME
 
-<img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 I'm **Pratik Raj**, a Computer Science and Engineering undergraduate specializing in Data Science at **SRM Institute of Science and Technology**.
 
@@ -114,7 +104,7 @@ developer = PratikRaj()
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=2500&pause=1000&color=A5A5C8&center=true&vCenter=true&width=650&lines=RECOGNITION+THROUGH+INNOVATION.;ENGINEERING+WITH+PURPOSE.;TURNING+IDEAS+INTO+IMPACT."/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=2500&pause=1200&color=A5A5C8&center=true&vCenter=true&width=650&lines=RECOGNITION+THROUGH+INNOVATION.;ENGINEERING+WITH+PURPOSE.;TURNING+IDEAS+INTO+IMPACT."/>
 
 </div>
 
@@ -399,59 +389,31 @@ Placement Dashboard (Offline)
 
 ---
 
-## 09. GITHUB ACTIVITY
+## 09. GITHUB ANALYTICS
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=2500&pause=1000&color=85859E&center=true&vCenter=true&width=650&lines=CODE.+COMMIT.+CREATE.;BUILDING+ONE+PROJECT+AT+A+TIME."/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=2500&pause=1200&color=85859E&center=true&vCenter=true&width=650&lines=CODE.+COMMIT.+CREATE.;CONSISTENCY+OVER+COMPLEXITY."/>
 
 <br/><br/>
 
-<!-- GITHUB PROFILE METRICS -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pratiik-glitch&show_icons=true&theme=transparent&hide_border=true&title_color=A5A5C8&text_color=999999&icon_color=818CF8&rank_icon=github&include_all_commits=true"/>
 
-<img src="https://img.shields.io/github/followers/Pratiik-glitch?label=FOLLOWERS&style=for-the-badge&color=444444&logo=github"/>
-<img src="https://img.shields.io/github/stars/Pratiik-glitch?label=TOTAL%20STARS&style=for-the-badge&color=444444&logo=github"/>
-<img src="https://img.shields.io/github/repos/Pratiik-glitch?label=PUBLIC%20REPOS&style=for-the-badge&color=444444&logo=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratiik-glitch&layout=compact&theme=transparent&hide_border=true&title_color=A5A5C8&text_color=999999&langs_count=8"/>
 
 <br/><br/>
 
-<!-- LANGUAGE DISTRIBUTION -->
-
-### LANGUAGE DISTRIBUTION
-
-<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratiik-glitch&layout=compact&theme=transparent&hide_border=true&title_color=A5A5C8&text_color=999999&langs_count=8"/>
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=Pratiik-glitch&theme=transparent&hide_border=true&ring=818CF8&fire=A5A5C8&currStreakLabel=A5A5C8&sideLabels=999999&dates=777777"/>
 
 <br/><br/>
 
-<!-- ACTIVITY GRAPH -->
-
-### CONTRIBUTION ACTIVITY
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pratiik-glitch&bg_color=0d1117&color=A5A5C8&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pratiik-glitch&bg_color=00000000&color=A5A5C8&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
 
 </div>
 
 ---
 
-## 10. REPOSITORY HIGHLIGHTS
-
-<div align="center">
-
-<a href="https://github.com/Pratiik-glitch">
-<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-555555?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
-| Project | Domain | Focus |
-|:---|:---|:---|
-| BioCause AI | Biomedical AI | GraphRAG & NLP |
-| Placement Dashboard | Data Science | Agentic AI & Analytics |
-| KairosEye | Software Engineering | API Monitoring |
-
----
-
-## 11. EDUCATION
+## 10. EDUCATION
 
 <div align="center">
 
@@ -463,13 +425,12 @@ Kattankulathur, Chennai
 
 Expected Graduation: 2027
 
-**CGPA: 7.8 / 10**
 
 </div>
 
 ---
 
-## 12. CONTRIBUTION MATRIX
+## 11. CONTRIBUTION MATRIX
 
 <div align="center">
 
@@ -487,7 +448,7 @@ Expected Graduation: 2027
 
 ---
 
-## 13. LET'S CONNECT
+## 12. LET'S CONNECT
 
 <div align="center">
 
@@ -515,12 +476,12 @@ Expected Graduation: 2027
 
 **ENGINEERING INTELLIGENCE. BUILDING IMPACT.**
 
-<br/><br/>
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:09090b,50:17152e,100:164e63&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:09090b,50:17152e,100:164e63&animation=twinkling"/>
 
 </div>
 
-<!-- ===================================================== -->
-<!--                    END OF README                      -->
-<!-- ===================================================== -->
+<!-- ======================================================== -->
+<!--                    END OF README                          -->
+<!-- ======================================================== -->
