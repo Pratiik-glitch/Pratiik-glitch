@@ -1,135 +1,348 @@
----
+
+<!-- ======================================================= -->
+<!--                    PRATIK RAJ                            -->
+<!-- ======================================================= -->
+
 <div align="center">
-  
-  <h1>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FF00&center=true&vCenter=true&width=435&lines=Hello+World!+I'm+Pratik;A+Web+Enthusiast+%26+Developer;Building+innovative+solutions." alt="Typing Animation"/>
-  </h1>
-  
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=PRATIK%20RAJ&fontSize=65&fontColor=ffffff&color=0:09090b,50:171717,100:27272a&stroke=6366f1&strokeWidth=1&animation=fadeIn&fontAlignY=50&desc=ENGINEERING%20INTELLIGENCE.%20BUILDING%20IMPACT.&descSize=13&descAlignY=70" width="100%" />
+
+<br/>
+
+<a href="https://pratik-raj.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit-6366f1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/pratikraj0/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:pratikraj02508@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Pratiik-glitch">
+  <img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**AI/ML Engineer · Full-Stack Developer · Researcher**
+
+*Transforming complex problems into intelligent, scalable solutions.*
+
 </div>
 
 ---
 
-<div align="center">
-  
-  ![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Pratik&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35)
-  
-</div>
+## `$ whoami`
+
+I'm **Pratik Raj**, a Computer Science and Engineering undergraduate specializing in Data Science at **SRM Institute of Science and Technology**.
+
+I work at the intersection of Artificial Intelligence, software engineering, and data-driven innovation — building systems that go beyond prototypes and solve practical problems.
+
+My experience spans Generative AI, Agentic Systems, GraphRAG, Computer Vision, NLP, full-stack engineering, and software testing.
+
+I'm particularly interested in engineering intelligent systems that are reliable, explainable, and scalable.
+
+```python
+class PratikRaj:
+
+    def __init__(self):
+        self.role = "AI/ML & Software Engineer"
+        self.education = "B.Tech CSE (Data Science) @ SRMIST"
+        self.graduation = 2027
+
+        self.specializations = [
+            "Artificial Intelligence & Machine Learning",
+            "Generative AI & Agentic Systems",
+            "GraphRAG & Knowledge Graphs",
+            "Computer Vision & NLP",
+            "Full-Stack Engineering",
+            "Software Testing & Automation"
+        ]
+
+        self.current_focus = [
+            "Building intelligent applications",
+            "Research-driven engineering",
+            "Scalable AI architectures"
+        ]
+
+    def say_hello(self):
+        return "Let's build something meaningful."
+```
+
+---
+
+## `01 / PROFESSIONAL HIGHLIGHTS`
+
+<table>
+<tr>
+<td width="50%">
+
+### 🏆 National Recognition
+**Hacktank – Optima 2025**
+
+Winner at IIT Kharagpur.
+
+Ranked 1st among 500+ teams. Awarded ₹50,000 for an AI-powered video proctoring solution.
+
+</td>
+<td width="50%">
+
+### 📄 Research & Innovation
+**IEEE Publications + Patent**
+
+Co-authored IEEE research publications and developed patented AI-based examination proctoring technology.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ☁️ AWS Certified
+**Machine Learning Engineer – Associate**
+
+Validated expertise in machine learning engineering and AWS technologies.
+
+</td>
+<td width="50%">
+
+### 🥇 Competitive Achievement
+**CodeEthics – Unstop**
+
+National-level winner for innovation and impact in sustainable technology.
+
+</td>
+</tr>
+</table>
+
+---
+
+## `02 / TECHNICAL ARSENAL`
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,sql&theme=dark"/>
+</p>
+
+### AI / Machine Learning / Generative AI
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark"/>
+</p>
+
+`Machine Learning` · `Deep Learning` · `Generative AI` · `LangGraph` · `GraphRAG` · `NLP` · `NER` · `Computer Vision` · `Vision Transformers` · `SciSpacy` · `NetworkX`
+
+### Full-Stack & Backend Engineering
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask&theme=dark"/>
+</p>
+
+`REST APIs` · `JWT Authentication` · `RBAC` · `Microservices` · `API Integration`
+
+### Data Engineering & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark"/>
+</p>
+
+`Pandas` · `ETL Pipelines` · `Data Analysis` · `Statistical Analysis` · `Predictive Analytics` · `Data Visualization` · `Data Warehousing`
+
+### Cloud, DevOps & Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode&theme=dark"/>
+</p>
+
+`CI/CD` · `Agile` · `OOP` · `Data Structures & Algorithms` · `Information Security`
+
+---
+
+## `03 / SELECTED ENGINEERING PROJECTS`
+
+### 🧬 BioCause AI
+**Decoupled GraphRAG Discovery Platform**
+
+`Python` `SciSpacy` `NetworkX` `Gemini API` `FastAPI` `React`
+
+An AI-powered literature-based discovery platform designed to identify evidence-grounded biomedical relationships and generate causal hypotheses.
+
+- Engineered a biomedical entity extraction pipeline using SciSpacy NER.
+- Developed a graph optimization workflow using NetworkX and statistical co-occurrence filtering.
+- Reduced 5,900 raw co-occurrences to 530 validated causal hypotheses.
+- Achieved **0.94 precision** through a noise-reduction pipeline.
+- Designed a decoupled architecture combining literature mining, knowledge graphs, and GraphRAG.
+
+**Focus:** Biomedical AI · Knowledge Graphs · GraphRAG · Research Automation
+
+---
+
+### 📊 Placement Dashboard & AI Chatbot
+**Intelligent Placement Analytics Platform**
+
+`Python` `Pandas` `LangGraph` `MongoDB` `FastAPI` `React`
+
+An end-to-end placement analytics platform integrating automated data processing, interactive visualizations, and an agentic conversational interface.
+
+- Built automated Pandas pipelines, reducing manual preprocessing time by **40%**.
+- Developed a LangGraph-powered chatbot with multi-hop semantic reasoning.
+- Improved natural-language database lookup latency by **40%**.
+- Achieved **95% test coverage**.
+- Developed predictive placement analytics and visualizations.
+- Improved data pipeline monitoring efficiency by **30%**.
+
+**Focus:** Agentic AI · Data Engineering · Full-Stack Development · Analytics
+
+---
+
+### 👁️ KairosEye
+**API Monitoring & Anomaly Detection System**
+
+`Python` `Flask` `REST APIs` `Machine Learning`
+
+A real-time API health monitoring and anomaly detection system developed in the Barclays Chennai campus context.
+
+- Developed intelligent API monitoring with tandem anomaly detection.
+- Achieved **82% detection accuracy**.
+- Reduced false positives by **25%**.
+- Created 50+ API dashboards.
+- Reduced engineering troubleshooting effort by **30%**.
+
+**Focus:** Software Reliability · API Monitoring · Machine Learning · Anomaly Detection
+
+---
+
+## `04 / RESEARCH & INTELLECTUAL PROPERTY`
+
+### 📑 IEEE Research Publications
+
+**AI-Based Exam Proctoring System**
+
+IEEE Scopus-indexed conference paper · September 2025 · Co-author
+
+- Transformer-based examination monitoring using Vision Transformers.
+- Multi-region behavioral analysis covering eyes, hands, and mouth.
+- Few-shot behavioral adaptation and temporal sequence modeling.
+- Graph reasoning for sequence-based cheating detection.
+
+**BioCause AI: A Decoupled GraphRAG Architecture for Automated Literature-Based Discovery and Causal Hypothesis Generation**
+
+IEEE · Presented at ComNet 2026
+
+- Combines biomedical literature mining and knowledge graphs.
+- Uses GraphRAG for evidence-grounded causal hypothesis generation.
+
+### 💡 Patent
+
+**AI-Based Exam Proctoring System using Transformers**
+
+Issued · Design Office, Kolkata · August 2025
+
+An adaptive remote examination proctoring framework integrating:
+
+- Vision Transformer (ViT)
+- Multi-Region of Interest Analysis
+- Few-Shot Behavior Profiling
+- Temporal Sequence Disruption Detection
+- Meta-Learning and Temporal Self-Attention
+
+---
+
+## `05 / CERTIFICATIONS`
+
+| Certification | Issuer |
+|---|---|
+| AWS Certified Machine Learning Engineer – Associate | Amazon Web Services |
+| Oracle Cloud Infrastructure 2025 Certified Generative AI Professional | Oracle |
+| Oracle Cloud Infrastructure 2025 Certified Data Science Professional | Oracle |
+| AWS Academy Graduate – Cloud Foundations | AWS Academy |
+| Business Intelligence and Data Analytics with Tableau | Coursera |
+
+---
+
+## `06 / EXPERIENCE & LEADERSHIP`
+
+**Full-Stack Intern — SRM Institute of Science and Technology**
+
+`August 2025 – November 2025`
+
+Placement Dashboard (Offline)
+
+- Contributed to the development of a placement analytics dashboard.
+- Worked across data engineering, Generative AI, and full-stack development.
+
+**Team Supervisor — Centinel**
+
+`August 2024 – March 2025`
+
+- Managed a multidisciplinary technical team.
+- Coordinated Agile project execution and mentored team members.
+- Led execution strategy for technical club activities.
+
+**Creative Head — Data Science Community**
+
+`June 2024 – June 2025`
+
+- Formulated data strategy and roadmaps.
+- Promoted automation, analytical efficiency, and reproducible workflows.
+
+---
+
+## `07 / GITHUB ANALYTICS`
 
 <div align="center">
 
-  ## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="Waving Hand" />
-  
-  ### Web Enthusiast • Designer • Developer
-  
-  I architect modern web applications and analyze data to build intelligent, resilient solutions.
-  
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pratiik-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratiik-glitch&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Pratiik-glitch&theme=tokyonight&hide_border=true" />
+
 </div>
 
 ---
 
-<div align="center">
-  
-  [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://pratik-raj.vercel.app/)
-  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pratiik-glitch)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratikraj0/)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratikraj02508@gmail.com)
-  [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/drpx0n)
-  [![Contact](https://img.shields.io/badge/Contact-FF0000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/exile0lr)
-  
-</div>
+## `08 / EDUCATION`
+
+**SRM Institute of Science and Technology**
+
+B.Tech — Computer Science and Engineering (Data Science)
+
+Expected Graduation: 2027 · CGPA: 7.8/10
 
 ---
 
-- 🔭 **Currently working on** my own projects
-- 👨🏼‍🎓 **Studying** CSE with a specialization in Data Science at SRM University - Kattankulathur
-- 🤝 **Open to** Web Development, Data Science, and Product Design collaborations
-- 💡 **Interested in** Building innovative solutions that make a difference
+## `09 / LET'S CONNECT`
 
----
+I'm open to opportunities, research collaborations, engineering challenges, and projects involving AI/ML, Generative AI, full-stack development, and intelligent systems.
 
 <div align="center">
-  
-  <img src="https://img.shields.io/badge/FOCUS-Web%20Development-808080?style=flat-square&logo=code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FOCUS-AI%2FML-9333EA?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FOCUS-Product%20Design-808080?style=flat-square&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FOCUS-Full%20Stack-00D9FF?style=flat-square&logo=full-stack&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FOCUS-Cloud-808080?style=flat-square&logo=google-cloud&logoColor=white"/>
-  
+
+<a href="https://pratik-raj.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/pratikraj0/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:pratikraj02508@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Pratiik-glitch">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**"Building intelligent systems. Engineering meaningful impact."**
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Pratiik-glitch&style=flat-square&color=6366f1&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,100:312e81&height=100&section=footer"/>
+
 </div>
-
----
-
-## 💻 Tech Stack (compact)
-
-<div align="center">
-  
-  ### Languages
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  
-  ### Web Technologies
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  
-  ### Databases & Cloud
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-  
-  ### Tools & Others
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" alt="Photoshop"/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
-  
-</div>
-
-
-## 🐍 GitHub Contribution Snake
-
-<div align="center">
-  
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pratiik-glitch/Pratiik-glitch/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pratiik-glitch/Pratiik-glitch/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Pratiik-glitch/Pratiik-glitch/output/github-snake.svg" />
-  </picture>
-  
-</div>
-
----
-
-<div align="center">
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=Pratiik-glitch&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
-  
-  <p>⭐️ From <a href="https://github.com/Pratiik-glitch">Pratiik-glitch</a></p>
-  
-</div>
-
----
-
-<div align="center">
-  
-  ### Let's connect and build something amazing together! 🚀
-  
-</div>
-
-
-
-
-
-
-
-
-
-
