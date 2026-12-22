@@ -425,7 +425,6 @@ Kattankulathur, Chennai
 
 Expected Graduation: 2027
 
-**CGPA: 7.8 / 10**
 
 </div>
 
