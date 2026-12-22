@@ -391,6 +391,11 @@ Placement Dashboard (Offline)
 
 ## 09. GITHUB ANALYTICS
 
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=2500&pause=1200&color=85859E&center=true&vCenter=true&width=650&lines=CODE.+COMMIT.+CREATE.;CONSISTENCY+OVER+COMPLEXITY."/>
+
+<br/><br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pratiik-glitch&show_icons=true&theme=transparent&hide_border=true&title_color=A5A5C8&text_color=999999&icon_color=818CF8&rank_icon=github&include_all_commits=true"/>
 
